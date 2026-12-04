@@ -681,3 +681,4 @@ Timestamp_Recorded,Market_Open_Time,Match_Date,League,Home_Team,Away_Team,Market
 2026-12-04 12:30:20,2026-12-05T05:00:00.000Z,2026-12-05,J2 League,Fujieda MYFC,Blaublitz Akita,Under 2.5,1.67,resting,61.5,59.6,1.9,5.51,,,PENDING,0.0,0.0,LIVE bot resting 454075415223
 2026-12-04 16:30:20,2026-12-06T13:00:00.000Z,2026-12-06,Denmark,FC Nordsjaelland,Lyngby,Over 2.5,1.45,resting,70.2,67.8,2.5,6.49,,,PENDING,0.0,0.0,LIVE bot resting 454100922232
 2026-12-04 18:50:24,,2026-12-04,SA_Portugal,Leixoes,Feirense,Over 1.5,2.5,SA_Halftime_InPlay,45.8,40.0,5.8,3.0,,,PENDING,0.0,0.0,SA HT in-play 454133460274
+2026-12-04 18:50:27,,2026-12-04,SA_Portugal,Leixoes,Feirense,Over 2.5,6.6,SA_Halftime_InPlay,20.3,15.2,5.2,3.0,,,PENDING,0.0,0.0,SA HT in-play 454133466763
