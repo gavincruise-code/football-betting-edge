@@ -690,3 +690,4 @@ Timestamp_Recorded,Market_Open_Time,Match_Date,League,Home_Team,Away_Team,Market
 2026-12-05 13:00:22,2026-12-05T13:00:00.000Z,2026-12-05,3. Liga,SV Meppen,Rot-Weiß Essen,Under 2.5,2.58,resting,40.7,38.7,2.0,3.16,,,PENDING,0.0,0.0,LIVE bot resting 454234091598
 2026-12-05 15:00:19,2026-12-05T15:15:00.000Z,2026-12-05,Segunda Division,Sabadell,Eibar,Under 2.5,1.7,resting,60.5,58.9,1.6,5.29,,,PENDING,0.0,0.0,LIVE bot resting 454199040243
 2026-12-05 15:00:27,2026-12-05T15:00:00.000Z,2026-12-05,Serbia,FK Crvena Zvezda,Železničar Pančevo,Over 2.5,1.63,resting,62.6,61.1,1.5,5.01,,,PENDING,0.0,0.0,LIVE bot resting 454273271330
+2026-12-05 16:04:25,,2026-12-05,SA_Spain,Sabadell,Eibar,Over 1.5,2.68,SA_Halftime_InPlay,41.6,37.3,4.3,3.0,,,PENDING,0.0,0.0,SA HT in-play 454298640083
