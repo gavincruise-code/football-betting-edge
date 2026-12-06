@@ -695,3 +695,4 @@ Timestamp_Recorded,Market_Open_Time,Match_Date,League,Home_Team,Away_Team,Market
 2026-12-06 13:00:12,2026-12-06T18:00:00.000Z,2026-12-06,Liga Portugal 2,Torreense,Sporting CP B,Under 2.5,1.91,resting,54.8,51.9,2.9,5.29,,,PENDING,0.0,0.0,LIVE bot resting 454205855456
 2026-12-06 13:00:13,2026-12-06T13:00:00.000Z,2026-12-06,Sweden,Orgryte IS,Varbergs BoIS FC,Over 2.5,1.94,resting,53.5,51.3,2.3,4.83,,,PENDING,0.0,0.0,LIVE bot resting 454247858268
 2026-12-06 13:48:28,,2026-12-06,SA_Turkey,Muğlaspor,Antalyaspor,Over 2.5,8.0,SA_Halftime_InPlay,16.3,12.5,3.8,3.0,,,PENDING,0.0,0.0,SA HT in-play 454453265588
+2026-12-06 13:50:30,,2026-12-06,SA_Turkey,Muğlaspor,Antalyaspor,Over 1.5,2.9,SA_Halftime_InPlay,40.3,34.5,5.8,3.0,,,PENDING,0.0,0.0,SA HT in-play 454453722679
