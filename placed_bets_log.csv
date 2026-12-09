@@ -700,3 +700,6 @@ Timestamp_Recorded,Market_Open_Time,Match_Date,League,Home_Team,Away_Team,Market
 2026-12-06 18:20:26,,2026-12-06,SA_Spain,Getafe,Valencia,Over 1.5,3.2,SA_Halftime_InPlay,41.6,31.2,10.3,3.0,,,PENDING,0.0,0.0,SA HT in-play 454510030217
 2026-12-08 18:00:06,2026-12-08T19:45:00.000Z,2026-12-08,Conference,Kidderminster,Carlisle,Under 2.5,2.22,resting,46.5,44.9,1.6,3.85,,,PENDING,0.0,0.0,LIVE bot resting 454704596504
 2026-12-08 20:30:07,2026-12-09T20:00:00.000Z,2026-12-09,Segunda Division,Granada,Tenerife,Under 2.5,1.74,resting,59.5,56.9,2.6,5.2,,,PENDING,0.0,0.0,LIVE bot resting 454708284553
+2026-12-09 02:10:27,,2026-12-09,SA_Colombia,America de Cali,Bucaramanga,Over 2.5,2.22,SA_Halftime_InPlay,51.3,45.0,6.3,3.0,,,PENDING,0.0,0.0,SA HT in-play 454761094936
+2026-12-09 20:48:23,,2026-12-09,SA_Spain,Granada CF,Tenerife,Over 2.5,2.58,SA_Halftime_InPlay,47.0,38.8,8.3,3.0,,,PENDING,0.0,0.0,SA HT in-play 454861793857
+2026-12-09 20:54:25,,2026-12-09,SA_Spain,FC Andorra,Mallorca,Over 2.5,2.3,SA_Halftime_InPlay,47.8,43.5,4.3,3.0,,,PENDING,0.0,0.0,SA HT in-play 454862438216
