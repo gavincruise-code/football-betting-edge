@@ -716,3 +716,4 @@ Timestamp_Recorded,Market_Open_Time,Match_Date,League,Home_Team,Away_Team,Market
 2026-12-12 13:30:20,2026-12-12T15:00:00.000Z,2026-12-12,League 1,Notts County,Plymouth,Under 2.5,2.02,resting,51.0,49.5,1.5,0.47,,,PENDING,0.0,0.0,LIVE bot resting 455178981165
 2026-12-12 13:30:21,2026-12-12T13:30:00.000Z,2026-12-12,Hungary,Paks,Nyiregyhaza,Over 2.5,1.56,resting,65.5,64.1,1.5,5.32,,,PENDING,0.0,0.0,LIVE bot resting 455178987256
 2026-12-12 15:50:23,,2026-12-12,SA_Scotland,Kilmarnock,Dundee,Over 2.5,2.14,SA_Halftime_InPlay,51.0,46.7,4.3,3.0,,,PENDING,0.0,0.0,SA HT in-play 455236817758
+2026-12-12 15:50:32,,2026-12-12,SA_Belgium,Kortrijk,Lommel United,Over 2.5,2.06,SA_Halftime_InPlay,54.1,48.5,5.6,3.0,,,PENDING,0.0,0.0,SA HT in-play 455236849386
