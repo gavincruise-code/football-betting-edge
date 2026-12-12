@@ -704,3 +704,7 @@ Timestamp_Recorded,Market_Open_Time,Match_Date,League,Home_Team,Away_Team,Market
 2026-12-09 20:48:23,,2026-12-09,SA_Spain,Granada CF,Tenerife,Over 2.5,2.58,SA_Halftime_InPlay,47.0,38.8,8.3,3.0,,,PENDING,0.0,0.0,SA HT in-play 454861793857
 2026-12-09 20:54:25,,2026-12-09,SA_Spain,FC Andorra,Mallorca,Over 2.5,2.3,SA_Halftime_InPlay,47.8,43.5,4.3,3.0,,,PENDING,0.0,0.0,SA HT in-play 454862438216
 2026-12-11 12:00:13,2026-12-12T15:00:00.000Z,2026-12-12,League 1,Huddersfield Town,Leyton Orient,Over 2.5,1.62,resting,63.4,61.1,2.4,5.03,,,PENDING,0.0,0.0,LIVE bot resting 454927088609
+2026-12-11 19:50:30,,2026-12-11,SA_Belgium,Excelsior Virton,Liège,Over 2.5,2.0,SA_Halftime_InPlay,54.1,50.0,4.1,3.0,,,PENDING,0.0,0.0,SA HT in-play 455090401176
+2026-12-11 20:24:24,,2026-12-11,SA_Poland,Legia Warszawa,Pogon Szczecin,Over 2.5,2.24,SA_Halftime_InPlay,54.2,44.6,9.6,3.0,,,PENDING,0.0,0.0,SA HT in-play 455096681180
+2026-12-11 21:06:25,,2026-12-11,SA_Portugal,Academico Viseu,Arouca,Over 2.5,2.26,SA_Halftime_InPlay,53.8,44.2,9.6,3.0,,,PENDING,0.0,0.0,SA HT in-play 455103387718
+2026-12-12 03:00:13,2026-12-13T14:00:00.000Z,2026-12-13,Indian Super League,Churchill Brothers,FC GOA,Over 2.5,1.83,resting,57.0,54.1,2.9,4.61,,,PENDING,0.0,0.0,LIVE bot resting 455119618455
