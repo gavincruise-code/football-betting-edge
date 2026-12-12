@@ -718,3 +718,5 @@ Timestamp_Recorded,Market_Open_Time,Match_Date,League,Home_Team,Away_Team,Market
 2026-12-12 15:50:23,,2026-12-12,SA_Scotland,Kilmarnock,Dundee,Over 2.5,2.14,SA_Halftime_InPlay,51.0,46.7,4.3,3.0,,,PENDING,0.0,0.0,SA HT in-play 455236817758
 2026-12-12 15:50:32,,2026-12-12,SA_Belgium,Kortrijk,Lommel United,Over 2.5,2.06,SA_Halftime_InPlay,54.1,48.5,5.6,3.0,,,PENDING,0.0,0.0,SA HT in-play 455236849386
 2026-12-12 18:52:22,,2026-12-12,SA_Portugal,Maritimo,Rio Ave,Over 2.5,2.32,SA_Halftime_InPlay,47.8,43.1,4.7,3.0,,,PENDING,0.0,0.0,SA HT in-play 455276645202
+2026-12-12 20:08:23,,2026-12-12,SA_Poland,Slask Wroclaw,Gornik Zabrze,Over 2.5,2.28,SA_Halftime_InPlay,48.2,43.9,4.4,3.0,,,PENDING,0.0,0.0,SA HT in-play 455289066719
+2026-12-12 23:00:12,2026-12-13T17:30:00.000Z,2026-12-13,Segunda Division,Mallorca,Burgos,Under 2.5,1.67,resting,61.6,59.8,1.8,6.42,,,PENDING,0.0,0.0,LIVE bot resting 455305037466
