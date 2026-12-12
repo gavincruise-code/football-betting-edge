@@ -709,3 +709,5 @@ Timestamp_Recorded,Market_Open_Time,Match_Date,League,Home_Team,Away_Team,Market
 2026-12-11 21:06:25,,2026-12-11,SA_Portugal,Academico Viseu,Arouca,Over 2.5,2.26,SA_Halftime_InPlay,53.8,44.2,9.6,3.0,,,PENDING,0.0,0.0,SA HT in-play 455103387718
 2026-12-12 03:00:13,2026-12-13T14:00:00.000Z,2026-12-13,Indian Super League,Churchill Brothers,FC GOA,Over 2.5,1.83,resting,57.0,54.1,2.9,4.61,,,PENDING,0.0,0.0,LIVE bot resting 455119618455
 2026-12-12 06:30:13,2026-12-12T15:00:00.000Z,2026-12-12,Romania,Corvinul Hunedoara,FC Botosani,Over 2.5,1.88,resting,54.8,53.0,1.8,4.59,,,PENDING,0.0,0.0,LIVE bot resting 455130524876
+2026-12-12 06:48:23,,2026-12-12,SA_Australia,Central Coast Mariners,Brisbane Roar,Over 2.5,2.02,SA_Halftime_InPlay,57.1,49.5,7.6,3.0,,,PENDING,0.0,0.0,SA HT in-play 455143738834
+2026-12-12 07:00:09,2026-12-12T14:30:00.000Z,2026-12-12,Slovakia,Skalica,Komárno,Under 2.5,1.98,resting,52.4,50.0,2.4,4.33,,,PENDING,0.0,0.0,LIVE bot resting 455029855316
