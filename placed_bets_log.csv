@@ -722,3 +722,4 @@ Timestamp_Recorded,Market_Open_Time,Match_Date,League,Home_Team,Away_Team,Market
 2026-12-12 23:00:12,2026-12-13T17:30:00.000Z,2026-12-13,Segunda Division,Mallorca,Burgos,Under 2.5,1.67,resting,61.6,59.8,1.8,6.42,,,PENDING,0.0,0.0,LIVE bot resting 455305037466
 2026-12-13 05:30:12,2026-12-13T11:00:00.000Z,2026-12-13,Liga Portugal 2,Farense,Amarante,Under 2.5,1.79,resting,57.7,55.6,2.2,4.49,,,PENDING,0.0,0.0,LIVE bot resting 455316649885
 2026-12-13 08:00:09,2026-12-13T14:00:00.000Z,2026-12-13,Serie B,Cremonese,Carrarese,Under 2.5,1.84,resting,56.7,53.8,3.0,4.88,,,PENDING,0.0,0.0,LIVE bot resting 455045173260
+2026-12-13 11:24:22,,2026-12-13,SA_Turkey,Boluspor,İstanbulspor,Over 2.5,2.32,SA_Halftime_InPlay,52.4,43.1,9.3,3.0,,,PENDING,0.0,0.0,SA HT in-play 455361697178
