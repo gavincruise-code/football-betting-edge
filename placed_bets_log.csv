@@ -748,3 +748,5 @@ Timestamp_Recorded,Market_Open_Time,Match_Date,League,Home_Team,Away_Team,Market
 2027-01-01 20:30:11,2027-01-02T15:00:00.000Z,2027-01-02,Scottish Championship,Inverness C,Dunfermline,Under 2.5,1.81,resting,56.6,54.9,1.8,13.4,,,PENDING,0.0,0.0,LIVE bot resting 457389960237
 2027-01-01 21:00:10,2027-01-02T15:00:00.000Z,2027-01-02,League 2,Northampton Town,Bristol Rovers,Under 2.5,1.73,resting,59.3,57.3,2.0,15.4,,,PENDING,0.0,0.0,LIVE bot resting 457276423780
 2027-01-02 08:00:09,2027-01-02T15:00:00.000Z,2027-01-02,League 2,Gillingham,Exeter,Under 2.5,1.81,resting,57.2,54.9,2.3,15.22,,,PENDING,0.0,0.0,LIVE bot resting 457315149646
+2027-01-02 09:36:24,,2027-01-02,SA_Australia,Sydney,Brisbane Roar,Over 2.5,2.02,SA_Halftime_InPlay,55.2,49.5,5.7,3.0,,,PENDING,0.0,0.0,SA HT in-play 457435763666
+2027-01-02 15:48:24,,2027-01-02,SA_Scotland,Falkirk,Hibernian,Over 2.5,2.06,SA_Halftime_InPlay,57.1,48.5,8.5,3.0,,,PENDING,0.0,0.0,SA HT in-play 457488992253
